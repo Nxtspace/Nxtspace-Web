@@ -1,5 +1,12 @@
 {
+  "compass": {
+    "north": "North",
+    "align-north": "Align view to north"
+  },
   "measurement": {
+    "drag-point": "Drag measurement point",
+    "bypass-snap": "Temporarily bypass snapping",
+    "constrain-axis": "Constrain to an axis",
     "mobile-switch-view": "Switch to {{view}}",
     "mobile-snap-short": "Snapped",
     "mobile-saved-short": "Saved",
@@ -26,6 +33,7 @@
     "mobile-add-point": "Add vertex",
     "mobile-saved": "Saved. Add a start point for the next measurement",
     "type": "Measurement type",
+    "result": "Measurement result",
     "start": "Start measuring",
     "title": "Measure",
     "distance": "Distance",
@@ -325,6 +333,7 @@
     "delete-confirm-title": "Delete Model",
     "delete-confirm-description": "Are you sure you want to delete this custom model? This action cannot be undone.",
     "classify": {
+      "measurement": "Measurement",
       "roof": "Roof",
       "stair": "Stair",
       "living-room": "Living Room",
@@ -342,6 +351,7 @@
       "window": "Window"
     },
     "element": {
+      "measurement": "Measurement",
       "Wall": "Wall",
       "angled-grab-bar": "Angled Grab Bar",
       "flat-shower-tray": "Flat Shower Tray",
@@ -3596,11 +3606,21 @@
     "elevation-roof-top": "Roof top"
   },
   "collapsible": {
+    "tree": {
+      "site": "Site",
+      "zones": "Zones",
+      "collections": "Collections",
+      "expand": "Expand",
+      "collapse": "Collapse"
+    },
     "2d-view": "2D View",
     "3d-view": "3D View",
     "guides": "Guides",
     "level": "Level",
+    "delete-layer-title": "Delete floor?",
+    "delete-layer-description": "“{{name}}” and all elements on this floor will be deleted.",
     "groups": "Elements",
+    "scene": "Scene",
     "properties": "Properties",
     "element": "Element",
     "tabs": {
@@ -4300,6 +4320,7 @@
     }
   },
   "element-prototype": {
+    "measurement": "Measurement",
     "roof": "Roof",
     "stair": "Stair",
     "wall": "Wall",
@@ -4395,39 +4416,39 @@
 
   "viewer": {
     "daylight": {
-        "sky": {
-            "title": "Sky",
-            "subtitle": "Light and weather for this view",
-            "reset": "Reset",
-            "close": "Close",
-            "sunrise": "Sunrise",
-            "sunset": "Sunset",
-            "followClock": "Follow the clock",
-            "followClockDetail": "The sun moves with your local clock.",
-            "liveDetail": "Follows your local clock. Sun position is approximate.",
-            "cloudCover": "Cloud cover",
-            "arc": "Drag the sun to set the time"
-        },
-        "time": {
-            "golden": "Golden hour",
-            "midday": "Midday",
-            "blue": "Blue hour",
-            "night": "Night",
-            "title": "Time of day"
-        },
-        "phase": {
-            "morning": "Morning",
-            "afternoon": "Afternoon"
-        },
-        "weather": {
-            "clear": "Clear",
-            "fair": "Fair",
-            "cloudy": "Cloudy",
-            "overcast": "Overcast"
-        },
-        "location": {
-            "use": "Use my location"
-        }
+      "sky": {
+        "title": "Sky",
+        "subtitle": "Light and weather for this view",
+        "reset": "Reset",
+        "close": "Close",
+        "sunrise": "Sunrise",
+        "sunset": "Sunset",
+        "followClock": "Follow the clock",
+        "followClockDetail": "The sun moves with your local clock.",
+        "liveDetail": "Follows your local clock. Sun position is approximate.",
+        "cloudCover": "Cloud cover",
+        "arc": "Drag the sun to set the time"
+      },
+      "time": {
+        "golden": "Golden hour",
+        "midday": "Midday",
+        "blue": "Blue hour",
+        "night": "Night",
+        "title": "Time of day"
+      },
+      "phase": {
+        "morning": "Morning",
+        "afternoon": "Afternoon"
+      },
+      "weather": {
+        "clear": "Clear",
+        "fair": "Fair",
+        "cloudy": "Cloudy",
+        "overcast": "Overcast"
+      },
+      "location": {
+        "use": "Use my location"
+      }
     }
-}
+  }
 }

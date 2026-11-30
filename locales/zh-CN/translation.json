@@ -1,5 +1,12 @@
 {
+  "compass": {
+    "north": "北向",
+    "align-north": "将视角对准北方"
+  },
   "measurement": {
+    "drag-point": "拖动测量点",
+    "bypass-snap": "临时关闭吸附",
+    "constrain-axis": "限制轴向",
     "mobile-switch-view": "切换到{{view}}",
     "mobile-snap-short": "已吸附",
     "mobile-saved-short": "已保存",
@@ -26,6 +33,7 @@
     "mobile-add-point": "添加顶点",
     "mobile-saved": "已保存，可继续添加下一条测量的起点",
     "type": "测量类型",
+    "result": "测量结果",
     "start": "开始测量",
     "title": "测量",
     "distance": "距离",
@@ -325,6 +333,7 @@
     "delete-confirm-title": "删除模型",
     "delete-confirm-description": "确定删除该自定义模型吗？删除后不可恢复。",
     "classify": {
+      "measurement": "测量",
       "roof": "屋顶",
       "stair": "楼梯",
       "living-room": "客厅",
@@ -342,6 +351,7 @@
       "window": "窗户"
     },
     "element": {
+      "measurement": "测量",
       "Wall": "墙",
       "angled-grab-bar": "斜向扶手",
       "flat-shower-tray": "淋浴底盘",
@@ -3596,11 +3606,21 @@
     "elevation-roof-top": "屋顶顶"
   },
   "collapsible": {
+    "tree": {
+      "site": "场地",
+      "zones": "区域",
+      "collections": "编组",
+      "expand": "展开",
+      "collapse": "收起"
+    },
     "2d-view": "二维视角",
     "3d-view": "三维视角",
     "guides": "参考线",
     "level": "楼层",
+    "delete-layer-title": "删除楼层？",
+    "delete-layer-description": "将删除「{{name}}」及楼层内的所有元素。",
     "groups": "元素",
+    "scene": "场景",
     "properties": "属性",
     "element": "元素",
     "tabs": {
@@ -4300,6 +4320,7 @@
     }
   },
   "element-prototype": {
+    "measurement": "测量",
     "roof": "屋顶",
     "stair": "楼梯",
     "wall": "墙体",
