@@ -1,4 +1,16 @@
 {
+  "flight": {
+    "mode": "飞行模式",
+    "start": "点击开始飞行",
+    "ascend": "上升",
+    "descend": "下降",
+    "boost": "加速",
+    "slow": "慢速",
+    "look": "转向",
+    "pause": "暂停飞行，释放鼠标",
+    "resume": "继续飞行",
+    "exit": "退出飞行"
+  },
   "compass": {
     "north": "北向",
     "align-north": "将视角对准北方"
@@ -197,6 +209,45 @@
     "front": "前",
     "back": "后"
   },
+  "reference-picture": {
+    "more-actions": "更多操作",
+    "title": "参考图",
+    "count_other": "此楼层有 {{count}} 张参考图",
+    "hide-all": "隐藏参考图",
+    "show-all": "显示参考图",
+    "upload": "上传参考图",
+    "rename": "重命名参考图",
+    "delete-description": "确定删除参考图「{{name}}」吗？",
+    "image": "图像",
+    "replacing": "正在替换…",
+    "close": "关闭参考图属性",
+    "scale": "参考比例尺",
+    "calibration": "标定",
+    "unscaled": "尚未设置比例尺",
+    "scaled": "已标定 · {{value}}",
+    "scaled-hidden": "已标定（隐藏）· {{value}}",
+    "add-scale": "新增比例尺",
+    "calibrated-length": "标定长度",
+    "edit-scale": "编辑比例尺",
+    "hide-scale": "隐藏比例尺",
+    "show-scale": "显示比例尺",
+    "scale-visibility": "比例尺可见性",
+    "clear-scale": "清除比例尺",
+    "scale-instructions": "选取图中一段已知距离，输入实际长度以标定比例。",
+    "pick-start": "点击第一个端点",
+    "pick-end": "点击第二个端点",
+    "quick-actions": "快捷操作",
+    "center": "居中",
+    "reset-rotation": "重置旋转",
+    "reset-scale": "重置图像比例",
+    "position": "位置",
+    "scale-opacity": "比例和透明度",
+    "rotate-corner": "拖动角点旋转",
+    "set-overlay-scale": "标定参考图比例",
+    "enter-length": "输入所画线段的实际长度，参考图将按此长度缩放。",
+    "drawn-line": "已绘制线段",
+    "scale-factor": "等比缩放 (XYZ)"
+  },
   "prompt": {
     "project-load-failed": "项目读取失败，已保留当前编辑内容。请检查宿主连接后重试。",
     "project-save-failed": "保存失败，更改尚未保存。请检查存储空间后再次手动保存。",
@@ -207,6 +258,8 @@
     "tips": "提示",
     "create-new-guide": "创建新参考线",
     "select-initial-position": "请选择场景中的初始位置。",
+    "no-layer-reference-image": "此楼层暂无参考图",
+    "reference-image-unreadable": "无法打开这张图片。",
     "image-file-prompt": "请上传图片文件！",
     "insert-reference-picture": "插入参考图",
     "replace-reference": "替换原来参考图",
@@ -3767,10 +3820,14 @@
       "ground-type": "地面类型",
       "ground-texture": "地面纹理",
       "ground-color": "地面颜色",
+      "camera-projection": "相机",
+      "camera-perspective": "透视相机",
+      "camera-orthographic": "正交相机",
       "render-quality": "画质",
       "render-quality-high": "高画质",
       "render-quality-balanced": "均衡",
       "render-quality-performance": "高性能",
+      "shadows": "阴影",
       "renderer-backend": "渲染模式",
       "renderer-backend-webgl": "WebGL",
       "renderer-backend-webgpu": "WebGPU",
@@ -3794,6 +3851,16 @@
     "recent-messages": "最近警告消息列表。."
   },
   "edit-handles": {
+    "reference-picture": {
+      "move": "移动参考图",
+      "resize": "等比缩放参考图",
+      "resize-top-left": "等比缩放参考图（左上角）",
+      "resize-top-right": "等比缩放参考图（右上角）",
+      "resize-bottom-left": "等比缩放参考图（左下角）",
+      "resize-bottom-right": "等比缩放参考图（右下角）",
+      "rotate": "旋转参考图",
+      "elevation": "调整参考图离地高度"
+    },
     "thing": {
       "left": "调整长度（左侧）",
       "right": "调整长度（右侧）",
@@ -4320,6 +4387,7 @@
     }
   },
   "element-prototype": {
+    "reference-picture": "参考图",
     "measurement": "测量",
     "roof": "屋顶",
     "stair": "楼梯",
