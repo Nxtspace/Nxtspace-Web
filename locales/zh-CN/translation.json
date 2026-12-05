@@ -3856,6 +3856,8 @@
   "edit-handles": {
     "group": {
       "move": "移动组合",
+      "elevation": "调整组合离地高度",
+      "height": "调整组合高度",
       "rotate": "旋转组合",
       "resize-top-left": "缩放组合（左上角）",
       "resize-top": "缩放组合（上边）",

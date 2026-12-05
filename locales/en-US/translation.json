@@ -3862,6 +3862,8 @@
   "edit-handles": {
     "group": {
       "move": "Move group",
+      "elevation": "Adjust group elevation",
+      "height": "Adjust group height",
       "rotate": "Rotate group",
       "resize-top-left": "Resize group (top left)",
       "resize-top": "Resize group (top edge)",
