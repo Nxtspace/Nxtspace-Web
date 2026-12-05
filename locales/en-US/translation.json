@@ -3860,6 +3860,18 @@
     "recent-messages": "List of recent warning messages."
   },
   "edit-handles": {
+    "group": {
+      "move": "Move group",
+      "rotate": "Rotate group",
+      "resize-top-left": "Resize group (top left)",
+      "resize-top": "Resize group (top edge)",
+      "resize-top-right": "Resize group (top right)",
+      "resize-right": "Resize group (right edge)",
+      "resize-bottom-right": "Resize group (bottom right)",
+      "resize-bottom": "Resize group (bottom edge)",
+      "resize-bottom-left": "Resize group (bottom left)",
+      "resize-left": "Resize group (left edge)"
+    },
     "reference-picture": {
       "move": "Move reference image",
       "resize": "Scale reference image proportionally",

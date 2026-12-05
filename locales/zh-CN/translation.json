@@ -3854,6 +3854,18 @@
     "recent-messages": "最近警告消息列表。."
   },
   "edit-handles": {
+    "group": {
+      "move": "移动组合",
+      "rotate": "旋转组合",
+      "resize-top-left": "缩放组合（左上角）",
+      "resize-top": "缩放组合（上边）",
+      "resize-top-right": "缩放组合（右上角）",
+      "resize-right": "缩放组合（右边）",
+      "resize-bottom-right": "缩放组合（右下角）",
+      "resize-bottom": "缩放组合（下边）",
+      "resize-bottom-left": "缩放组合（左下角）",
+      "resize-left": "缩放组合（左边）"
+    },
     "reference-picture": {
       "move": "移动参考图",
       "resize": "等比缩放参考图",
