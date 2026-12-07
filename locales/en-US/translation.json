@@ -206,7 +206,20 @@
     "agent-panel": "Agent",
     "view-3d": "3D",
     "view-2d": "2D",
-    "menu": "Menu"
+    "menu": "Menu",
+    "planting-pattern": "Pattern",
+    "planting-pattern-drifts": "Drifts",
+    "planting-pattern-mixed": "Mixed",
+    "planting-pattern-rows": "Rows",
+    "planting-ground": "Ground",
+    "planting-ground-soil": "Soil",
+    "planting-ground-mulch": "Mulch",
+    "planting-ground-none": "None",
+    "planting-edging": "Edging",
+    "planting-edging-none": "None",
+    "planting-edging-steel": "Steel",
+    "planting-edging-stone": "Stone",
+    "planting-seed": "Seed"
   },
   "view-helper": {
     "right": "Right",
@@ -410,7 +423,8 @@
       "miscellaneous": "Miscellaneous",
       "wall": "Wall",
       "door": "Door",
-      "window": "Window"
+      "window": "Window",
+      "planting-bed": "Planting Bed"
     },
     "element": {
       "measurement": "Measurement",
@@ -2364,6 +2378,7 @@
       "Shed": "Shed",
       "Mansard": "Mansard",
       "Gable": "Gable",
+      "Planting Bed": "Planting Bed",
       "Hip": "Hip",
       "Conical": "Conical",
       "Curved Stairs": "Curved Stairs",
@@ -3713,7 +3728,7 @@
       "no-model": "Add and enable a model in Settings first",
       "host-hint": "Add custom models in Settings → Models",
       "request-failed": "Request failed",
-      "drawn": "Drew {{walls}} walls, {{holes}} openings, {{things}} items, {{zones}} zones, {{roofs}} roofs, {{stairs}} stairs",
+      "drawn": "Drew {{walls}} walls, {{holes}} openings, {{things}} items, {{zones}} zones, {{plantingBeds}} planting beds, {{roofs}} roofs, {{stairs}} stairs",
       "removed": "Removed {{removed}} objects",
       "undo-all": "Undo",
       "keep-all": "Accept",
@@ -3844,6 +3859,7 @@
       "roam-collision-walls": "Walls",
       "roam-collision-things": "Things",
       "roam-collision-holes": "Doors & Windows",
+      "roam-collision-planting-beds": "Planting Beds",
       "roam-collision-roofs": "Roofs",
       "roam-collision-stairs": "Stairs",
       "color": "Color",
@@ -4208,6 +4224,21 @@
     "zoom-in": "Zoom In",
     "zoom-out": "Zoom Out"
   },
+  "planting-bed": {
+    "pick-point": "Pick Point",
+    "finish": "Finish",
+    "back": "Undo Point",
+    "cancel": "Cancel",
+    "error": {
+      "min-points": "Add at least three outline points.",
+      "points": "Use 3 to 64 outline points, without repeating the first point.",
+      "coordinate": "Outline coordinates must be finite and within ±10,000 metres.",
+      "simple": "The planting outline must be a simple polygon with no crossings or repeated points.",
+      "area": "A planting bed must cover between 0.25 and 2,500 square metres.",
+      "extent": "Keep each planting bed within a 200 metre span.",
+      "max-points": "The outline has 64 points. Press Enter to plant it, or Backspace to revise it."
+    }
+  },
   "feedback": {
     "issue-report": "Issue Feedback"
   },
@@ -4417,6 +4448,7 @@
     "wall": "Wall",
     "hole": "Hole",
     "zone": "Zone",
+    "planting-bed": "Planting bed",
     "room": "Room",
     "thing": "Thing",
     "vertex": "Vertex",

@@ -201,7 +201,20 @@
     "agent-panel": "智能体",
     "view-3d": "三维",
     "view-2d": "二维",
-    "menu": "菜单"
+    "menu": "菜单",
+    "planting-pattern": "散布图案",
+    "planting-pattern-drifts": "自然团簇",
+    "planting-pattern-mixed": "混合散点",
+    "planting-pattern-rows": "行列式",
+    "planting-ground": "地被",
+    "planting-ground-soil": "裸土",
+    "planting-ground-mulch": "覆盖物",
+    "planting-ground-none": "无",
+    "planting-edging": "镶边",
+    "planting-edging-none": "无",
+    "planting-edging-steel": "钢制",
+    "planting-edging-stone": "石材",
+    "planting-seed": "随机种子"
   },
   "view-helper": {
     "right": "右",
@@ -404,7 +417,8 @@
       "miscellaneous": "其它",
       "wall": "墙体",
       "door": "门",
-      "window": "窗户"
+      "window": "窗户",
+      "planting-bed": "植被床"
     },
     "element": {
       "measurement": "测量",
@@ -2358,6 +2372,7 @@
       "Shed": "单坡屋顶",
       "Mansard": "孟莎式屋顶",
       "Gable": "双坡屋顶",
+      "Planting Bed": "植被床",
       "Hip": "四坡屋顶",
       "Conical": "圆锥屋顶",
       "Curved Stairs": "弧形楼梯",
@@ -3707,7 +3722,7 @@
       "no-model": "请先在系统设置中添加并启用模型",
       "host-hint": "在「系统设置 → 模型」中添加自定义模型",
       "request-failed": "请求失败",
-      "drawn": "已绘制 {{walls}} 面墙、{{holes}} 个门窗、{{things}} 件家具、{{zones}} 个区域、{{roofs}} 个屋顶、{{stairs}} 部楼梯",
+      "drawn": "已绘制 {{walls}} 面墙、{{holes}} 个门窗、{{things}} 件家具、{{zones}} 个区域、{{plantingBeds}} 个植被床、{{roofs}} 个屋顶、{{stairs}} 部楼梯",
       "removed": "已删除 {{removed}} 个对象",
       "undo-all": "撤销",
       "keep-all": "接受",
@@ -3838,6 +3853,7 @@
       "roam-collision-walls": "墙体",
       "roam-collision-things": "物体",
       "roam-collision-holes": "门窗",
+      "roam-collision-planting-beds": "植被床",
       "roam-collision-roofs": "屋顶",
       "roam-collision-stairs": "楼梯",
       "color": "颜色",
@@ -4202,6 +4218,21 @@
     "zoom-in": "放大",
     "zoom-out": "缩小"
   },
+  "planting-bed": {
+    "pick-point": "取点",
+    "finish": "完成绘制",
+    "back": "回退一点",
+    "cancel": "取消绘制",
+    "error": {
+      "min-points": "至少需要 3 个轮廓点",
+      "points": "轮廓点需为 3–64 个，且不要重复首点",
+      "coordinate": "轮廓坐标超出允许范围",
+      "simple": "轮廓不能自交，也不能重复落点",
+      "area": "植被床面积需在 0.25–2500 平方米之间",
+      "extent": "植被床单边跨度不能超过 200 米",
+      "max-points": "已达 64 个点上限，按回车完成绘制，或按退格键回退修改"
+    }
+  },
   "feedback": {
     "issue-report": "问题反馈"
   },
@@ -4411,6 +4442,7 @@
     "wall": "墙体",
     "hole": "门窗",
     "zone": "区域",
+    "planting-bed": "植被床",
     "room": "房间",
     "thing": "物件",
     "vertex": "顶点",
