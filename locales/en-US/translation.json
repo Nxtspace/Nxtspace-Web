@@ -58,7 +58,7 @@
     "unit": "Measurement unit",
     "height": "Perpendicular height",
     "edit-height": "Set volume height",
-    "back": "Remove last point",
+    "back": "Undo point",
     "cancel": "Cancel",
     "save": "Save measurement",
     "finish": "Finish measurement",
@@ -115,6 +115,8 @@
     "save": "Save",
     "switch-3d-view": "Switch 3D View",
     "switch-2d-view": "Switch 2D View",
+    "scene-split": "Split View",
+    "scene-split-swap": "Swap sides",
     "copy": "Copy",
     "paste": "Paste",
     "cut": "Cut",
@@ -150,6 +152,7 @@
     "width": "Width",
     "height": "Height",
     "altitude": "Altitude",
+    "terrace-thickness": "Floor thickness",
     "curve-offset": "Curve",
     "offset-x": "Offset X",
     "offset-y": "Offset Y",
@@ -424,7 +427,8 @@
       "wall": "Wall",
       "door": "Door",
       "window": "Window",
-      "planting-bed": "Planting Bed"
+      "planting-bed": "Planting Bed",
+      "terrace": "Terrace"
     },
     "element": {
       "measurement": "Measurement",
@@ -2379,6 +2383,7 @@
       "Mansard": "Mansard",
       "Gable": "Gable",
       "Planting Bed": "Planting Bed",
+      "Terrace": "Terrace",
       "Hip": "Hip",
       "Conical": "Conical",
       "Curved Stairs": "Curved Stairs",
@@ -3728,7 +3733,7 @@
       "no-model": "Add and enable a model in Settings first",
       "host-hint": "Add custom models in Settings → Models",
       "request-failed": "Request failed",
-      "drawn": "Drew {{walls}} walls, {{holes}} openings, {{things}} items, {{zones}} zones, {{plantingBeds}} planting beds, {{roofs}} roofs, {{stairs}} stairs",
+      "drawn": "Drew {{walls}} walls, {{holes}} openings, {{things}} items, {{zones}} zones, {{plantingBeds}} planting beds, {{terraces}} terraces, {{roofs}} roofs, {{stairs}} stairs",
       "removed": "Removed {{removed}} objects",
       "undo-all": "Undo",
       "keep-all": "Accept",
@@ -3860,6 +3865,7 @@
       "roam-collision-things": "Things",
       "roam-collision-holes": "Doors & Windows",
       "roam-collision-planting-beds": "Planting Beds",
+      "roam-collision-terraces": "Terraces",
       "roam-collision-roofs": "Roofs",
       "roam-collision-stairs": "Stairs",
       "color": "Color",
@@ -3956,13 +3962,13 @@
       "conical": "Conical",
       "barrel": "Barrel"
     },
-    "first-corner": "Press and drag to draw the roof",
-    "second-corner": "Release to finish the roof",
+    "first-corner": "Press and drag to draw",
+    "second-corner": "Release to finish",
     "pick-room": "Select a rectangular room",
     "room": "Pick room",
     "draw": "Draw footprint",
-    "ridge-long": "Long ridge (R)",
-    "ridge-short": "Short ridge (R)",
+    "ridge-long": "Long ridge",
+    "ridge-short": "Short ridge",
     "segment": "Roof segment",
     "type": "Roof type",
     "add-segment": "Add Segment",
@@ -4047,8 +4053,8 @@
       "landing": "Landing",
       "winder": "Winder"
     },
-    "place": "Click to place the stair",
-    "rotate": "Rotate (R)",
+    "place": "Click to place",
+    "rotate": "Rotate",
     "sections": {
       "shape": "Shape",
       "segments": "Segments",
@@ -4239,6 +4245,23 @@
       "max-points": "The outline has 64 points. Press Enter to plant it, or Backspace to revise it."
     }
   },
+  "terrace": {
+    "pick-point": "Pick Point",
+    "finish": "Finish",
+    "back": "Undo point",
+    "cancel": "Cancel",
+    "done": "Done",
+    "rect-corner": "Set a corner, then the opposite",
+    "rect-drag": "Drag to draw",
+    "poly-point": "Add points, click the first to close",
+    "shape-rectangle": "Rectangle",
+    "shape-polygon": "Polygon",
+    "error": {
+      "crossing": "Edges can't cross",
+      "too-small": "Too small for a terrace.",
+      "occupied": "Can't place a terrace here."
+    }
+  },
   "feedback": {
     "issue-report": "Issue Feedback"
   },
@@ -4308,6 +4331,9 @@
       "space-key": "Space Key",
       "right-button": "Right Button",
       "left-button": "Left Button",
+      "tap": "Tap",
+      "long-press": "Long press",
+      "two-finger-drag": "Two-finger drag",
       "delete-key": "Delete",
       "backspace-key": "Backspace"
     },
@@ -4350,6 +4376,8 @@
     },
     "draw-operation": {
       "name": "Draw Operation",
+      "draw": "Click to draw",
+      "draw-hole": "Draw on a wall",
       "cancel-adsorption": "Cancel Adsorption",
       "cancel-adsorption-verb": "Hold ",
       "cancel-drawing": "Cancel Drawing"
@@ -4449,6 +4477,7 @@
     "hole": "Hole",
     "zone": "Zone",
     "planting-bed": "Planting bed",
+    "terrace": "Terrace",
     "room": "Room",
     "thing": "Thing",
     "vertex": "Vertex",

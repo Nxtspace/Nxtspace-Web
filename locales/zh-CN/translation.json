@@ -115,6 +115,8 @@
     "save": "保存",
     "switch-3d-view": "切换3D视图",
     "switch-2d-view": "切换2D视图",
+    "scene-split": "场景分割",
+    "scene-split-swap": "左右互换",
     "copy": "复制",
     "paste": "粘贴",
     "cut": "剪切",
@@ -150,6 +152,7 @@
     "width": "宽度",
     "height": "高度",
     "altitude": "离地高度",
+    "terrace-thickness": "楼板厚度",
     "curve-offset": "弧高",
     "offset-x": "X轴偏移",
     "offset-y": "Y轴偏移",
@@ -214,7 +217,18 @@
     "planting-edging-none": "无",
     "planting-edging-steel": "钢制",
     "planting-edging-stone": "石材",
-    "planting-seed": "随机种子"
+    "planting-seed": "随机种子",
+    "terrace-material": "台面材质",
+    "terrace-material-wood": "木地板",
+    "terrace-material-stone": "石材",
+    "terrace-material-composite": "复合地板",
+    "terrace-material-tile": "瓷砖",
+    "terrace-railing": "围栏",
+    "terrace-railing-none": "无",
+    "terrace-railing-glass": "玻璃",
+    "terrace-railing-metal": "金属",
+    "terrace-railing-wood": "木栏",
+    "terrace-railing-height": "围栏高度"
   },
   "view-helper": {
     "right": "右",
@@ -418,7 +432,8 @@
       "wall": "墙体",
       "door": "门",
       "window": "窗户",
-      "planting-bed": "植被床"
+      "planting-bed": "植被床",
+      "terrace": "露台"
     },
     "element": {
       "measurement": "测量",
@@ -2373,6 +2388,7 @@
       "Mansard": "孟莎式屋顶",
       "Gable": "双坡屋顶",
       "Planting Bed": "植被床",
+      "Terrace": "露台",
       "Hip": "四坡屋顶",
       "Conical": "圆锥屋顶",
       "Curved Stairs": "弧形楼梯",
@@ -3722,7 +3738,7 @@
       "no-model": "请先在系统设置中添加并启用模型",
       "host-hint": "在「系统设置 → 模型」中添加自定义模型",
       "request-failed": "请求失败",
-      "drawn": "已绘制 {{walls}} 面墙、{{holes}} 个门窗、{{things}} 件家具、{{zones}} 个区域、{{plantingBeds}} 个植被床、{{roofs}} 个屋顶、{{stairs}} 部楼梯",
+      "drawn": "已绘制 {{walls}} 面墙、{{holes}} 个门窗、{{things}} 件家具、{{zones}} 个区域、{{plantingBeds}} 个植被床、{{terraces}} 个露台、{{roofs}} 个屋顶、{{stairs}} 部楼梯",
       "removed": "已删除 {{removed}} 个对象",
       "undo-all": "撤销",
       "keep-all": "接受",
@@ -3854,6 +3870,7 @@
       "roam-collision-things": "物体",
       "roam-collision-holes": "门窗",
       "roam-collision-planting-beds": "植被床",
+      "roam-collision-terraces": "露台",
       "roam-collision-roofs": "屋顶",
       "roam-collision-stairs": "楼梯",
       "color": "颜色",
@@ -3950,13 +3967,13 @@
       "conical": "圆锥屋顶",
       "barrel": "拱形屋顶"
     },
-    "first-corner": "按住并拖动绘制屋顶",
-    "second-corner": "松开完成屋顶",
+    "first-corner": "按住并拖动绘制",
+    "second-corner": "松开完成",
     "pick-room": "选择一个矩形房间",
     "room": "按房间创建",
     "draw": "绘制轮廓",
-    "ridge-long": "沿长边设屋脊（R）",
-    "ridge-short": "沿短边设屋脊（R）",
+    "ridge-long": "沿长边设屋脊",
+    "ridge-short": "沿短边设屋脊",
     "segment": "屋顶分段",
     "type": "屋顶类型",
     "add-segment": "添加分段",
@@ -4041,8 +4058,8 @@
       "landing": "平台",
       "winder": "扇形踏步"
     },
-    "place": "点击放置楼梯",
-    "rotate": "旋转（R）",
+    "place": "点击放置",
+    "rotate": "旋转",
     "sections": {
       "shape": "形状",
       "segments": "分段",
@@ -4233,6 +4250,23 @@
       "max-points": "已达 64 个点上限，按回车完成绘制，或按退格键回退修改"
     }
   },
+  "terrace": {
+    "pick-point": "取点",
+    "finish": "完成绘制",
+    "back": "回退一点",
+    "cancel": "取消绘制",
+    "done": "完成",
+    "rect-corner": "定角，再点对角",
+    "rect-drag": "拖拽绘制",
+    "poly-point": "加点，点首点闭合",
+    "shape-rectangle": "矩形",
+    "shape-polygon": "多边形",
+    "error": {
+      "crossing": "边不能相交",
+      "too-small": "露台面积太小",
+      "occupied": "这里不能放置露台"
+    }
+  },
   "feedback": {
     "issue-report": "问题反馈"
   },
@@ -4302,6 +4336,9 @@
       "space-key": "空格键",
       "right-button": "右键",
       "left-button": "左键",
+      "tap": "单击",
+      "long-press": "长按",
+      "two-finger-drag": "双指拖动",
       "delete-key": "Delete",
       "backspace-key": "Backspace"
     },
@@ -4344,6 +4381,8 @@
     },
     "draw-operation": {
       "name": "绘制操作",
+      "draw": "点击绘制",
+      "draw-hole": "在墙体上绘制",
       "cancel-adsorption": "取消吸附",
       "cancel-adsorption-verb": "按住",
       "cancel-drawing": "取消绘制"
@@ -4443,6 +4482,7 @@
     "hole": "门窗",
     "zone": "区域",
     "planting-bed": "植被床",
+    "terrace": "露台",
     "room": "房间",
     "thing": "物件",
     "vertex": "顶点",
