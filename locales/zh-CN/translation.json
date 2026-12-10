@@ -4340,7 +4340,8 @@
       "long-press": "长按",
       "two-finger-drag": "双指拖动",
       "delete-key": "Delete",
-      "backspace-key": "Backspace"
+      "backspace-key": "Backspace",
+      "middle-button": "中键"
     },
     "select-operation": {
       "name": "选择操作",
@@ -4375,6 +4376,7 @@
       "2d-zoom-in": "2D放大",
       "2d-zoom-out": "2D缩小",
       "canvas-pan": "平移画布",
+      "canvas-rotate": "旋转画布",
       "focus-global": "聚焦全局",
       "focus-selection": "聚焦选区",
       "toggle-2d-3d-view": "切换2D/3D视图"

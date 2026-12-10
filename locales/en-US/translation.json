@@ -4335,7 +4335,8 @@
       "long-press": "Long press",
       "two-finger-drag": "Two-finger drag",
       "delete-key": "Delete",
-      "backspace-key": "Backspace"
+      "backspace-key": "Backspace",
+      "middle-button": "Middle Button"
     },
     "select-operation": {
       "name": "Select Operation",
@@ -4370,6 +4371,7 @@
       "2d-zoom-in": "2D Zoom In",
       "2d-zoom-out": "2D Zoom Out",
       "canvas-pan": "Pan Canvas",
+      "canvas-rotate": "Rotate Canvas",
       "focus-global": "Focus on Entire Scene",
       "focus-selection": "Focus on Selection",
       "toggle-2d-3d-view": "Toggle 2D/3D View"
