@@ -4577,7 +4577,7 @@
     "daylight": {
       "sky": {
         "title": "天空",
-        "subtitle": "当前视图的光照与天气",
+        "subtitle": "当前光照与天气",
         "reset": "重置",
         "close": "关闭",
         "sunrise": "日出",
@@ -4593,7 +4593,8 @@
         "midday": "正午",
         "blue": "蓝调时刻",
         "night": "夜晚",
-        "title": "一天中的时间"
+        "title": "一天中的时间",
+        "preset": "时段"
       },
       "phase": {
         "morning": "早晨",
