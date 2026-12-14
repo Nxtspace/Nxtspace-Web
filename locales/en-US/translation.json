@@ -181,6 +181,12 @@
     "search": "Search",
     "visible": "Visible",
     "name": "Name",
+    "basic-properties": "Basic Properties",
+    "custom-properties": "Custom Properties",
+    "custom-properties-tip": "Add custom key-value properties to elements; they are written to the model extras when exporting GLB/GLTF and can be read when picking the model.",
+    "property-name": "Property",
+    "property-value": "Value",
+    "add-property": "Add Property",
     "opacity": "Opacity",
     "sagitta": "Sagitta",
     "subdivision": "Subdivision",
@@ -303,7 +309,8 @@
     "new-project": "New Project",
     "new-project-description": "This will clear the current project and create a new one. Continue?",
     "close-project": "Close Project",
-    "close-project-description": "Close the current project and return to the home screen?"
+    "close-project-description": "Close the current project and return to the home screen?",
+    "file-read-failed": "Failed to read the selected file. Please try again."
   },
   "scene": {
     "2d-frame-rate": "2D Frame Rate",
@@ -3992,7 +3999,7 @@
       "conicalSweepAngle": "Sweep angle",
       "diameter": "Diameter",
       "pitch": "Pitch",
-      "wallHeight": "Heel height",
+      "eaveHeight": "Heel height",
       "overhang": "Eave Overhang",
       "endOverhang": "End Overhang",
       "gableOverhang": "Gable Overhang",
@@ -4223,6 +4230,7 @@
     "export-success-android": "Exported {{fileName}} to Downloads/Nxtspace",
     "export-success-ios": "Exported {{fileName}} to the Files app (On My iPhone → Nxtspace Mobile → Download → Nxtspace)",
     "import-success": "Imported {{fileName}}",
+    "import-overwrite-success": "Overwrote and imported {{fileName}}",
     "exporting": "Exporting...",
     "importing": "Importing..."
   },

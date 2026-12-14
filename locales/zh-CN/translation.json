@@ -181,6 +181,12 @@
     "search": "搜索",
     "visible": "可见性",
     "name": "名称",
+    "basic-properties": "基础属性",
+    "custom-properties": "自定义属性",
+    "custom-properties-tip": "为元素添加自定义键值属性；导出 GLB/GLTF 时写入模型 extras，拾取选中模型时可读取。",
+    "property-name": "属性名",
+    "property-value": "属性值",
+    "add-property": "添加属性",
     "opacity": "透明度",
     "sagitta": "弦高",
     "subdivision": "细分",
@@ -308,7 +314,8 @@
     "new-project": "新建项目",
     "new-project-description": "此操作将清空当前项目并创建新项目，是否继续？",
     "close-project": "关闭项目",
-    "close-project-description": "确定关闭当前项目并返回首页吗？"
+    "close-project-description": "确定关闭当前项目并返回首页吗？",
+    "file-read-failed": "读取所选文件失败，请重试"
   },
   "scene": {
     "2d-frame-rate": "二维帧率",
@@ -3997,7 +4004,7 @@
       "conicalSweepAngle": "覆盖角",
       "diameter": "直径",
       "pitch": "坡度",
-      "wallHeight": "檐墙高度",
+      "eaveHeight": "檐墙高度",
       "overhang": "水平挑檐",
       "endOverhang": "端部挑檐",
       "gableOverhang": "山墙挑檐",
@@ -4228,6 +4235,7 @@
     "export-success-android": "已导出 {{fileName}} 到「下载/Nxtspace」",
     "export-success-ios": "已导出 {{fileName}} 到「文件」App（我的 iPhone → Nxtspace Mobile → Download → Nxtspace）",
     "import-success": "已导入 {{fileName}}",
+    "import-overwrite-success": "已覆盖导入 {{fileName}}",
     "exporting": "正在导出...",
     "importing": "正在导入..."
   },
