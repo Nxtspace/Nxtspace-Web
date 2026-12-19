@@ -3947,6 +3947,7 @@
       "side-a": "Adjust wall thickness",
       "side-b": "Adjust wall thickness",
       "curve": "Drag to curve wall",
+      "arcify": "Click to arcify the wall",
       "split": "Click to split the wall"
     }
   },
@@ -4274,7 +4275,7 @@
   },
   "wall-split": {
     "place-cut": "Move along wall, click to cut",
-    "cancel-hint": "Cancel split",
+    "cancel-hint": "Cancel",
     "bypass-snap": "Bypass snapping",
     "wheel-hint": "{{count}} cuts · scroll to change",
     "cut-count": "{{count}} cut(s)",
@@ -4402,7 +4403,7 @@
       "draw-hole": "Draw on a wall",
       "cancel-adsorption": "Cancel Adsorption",
       "cancel-adsorption-verb": "Hold ",
-      "cancel-drawing": "Cancel Drawing",
+      "cancel-drawing": "Cancel",
       "placement-single": "Place once",
       "placement-continuous": "Place continuously"
     },
@@ -4626,5 +4627,19 @@
         "use": "Use my location"
       }
     }
+  },
+  "wall-arcify": {
+    "wheel-target": "Scroll adjusts",
+    "step": "Step",
+    "switch-target": "Switch to {{target}}",
+    "switch-step": "Step {{step}} cm",
+    "cancel-hint": "Cancel",
+    "wheel-hint": "{{target}} {{value}} · Scroll",
+    "sagitta-decrease": "Decrease sagitta",
+    "sagitta-increase": "Increase sagitta",
+    "subdivision-decrease": "Fewer subdivisions",
+    "subdivision-increase": "More subdivisions",
+    "confirm-hint": "Confirm",
+    "confirm-double-tap": "Double-tap to confirm"
   }
 }

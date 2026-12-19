@@ -3952,6 +3952,7 @@
       "side-a": "调整墙厚",
       "side-b": "调整墙厚",
       "curve": "拖动弯曲墙体",
+      "arcify": "点击弧线化墙体",
       "split": "点击分割墙体"
     }
   },
@@ -4247,9 +4248,9 @@
   },
   "planting-bed": {
     "pick-point": "取点",
-    "finish": "完成绘制",
+    "finish": "完成",
     "back": "回退一点",
-    "cancel": "取消绘制",
+    "cancel": "取消",
     "error": {
       "min-points": "至少需要 3 个轮廓点",
       "points": "轮廓点需为 3–64 个，且不要重复首点",
@@ -4257,14 +4258,14 @@
       "simple": "轮廓不能自交，也不能重复落点",
       "area": "植被床面积需在 0.25–2500 平方米之间",
       "extent": "植被床单边跨度不能超过 200 米",
-      "max-points": "已达 64 个点上限，按回车完成绘制，或按退格键回退修改"
+      "max-points": "已达 64 个点上限，按回车完成，或按退格键回退修改"
     }
   },
   "terrace": {
     "pick-point": "取点",
-    "finish": "完成绘制",
+    "finish": "完成",
     "back": "回退一点",
-    "cancel": "取消绘制",
+    "cancel": "取消",
     "done": "完成",
     "rect-corner": "定角，再点对角",
     "rect-drag": "拖拽绘制",
@@ -4279,7 +4280,7 @@
   },
   "wall-split": {
     "place-cut": "沿墙移动，点击落刀",
-    "cancel-hint": "取消分割",
+    "cancel-hint": "取消",
     "bypass-snap": "临时跳过吸附",
     "wheel-hint": "{{count}} 段 · 滚轮调整",
     "cut-count": "{{count}} 段",
@@ -4407,7 +4408,7 @@
       "draw-hole": "在墙体上绘制",
       "cancel-adsorption": "取消吸附",
       "cancel-adsorption-verb": "按住",
-      "cancel-drawing": "取消绘制",
+      "cancel-drawing": "取消",
       "placement-single": "单次放置",
       "placement-continuous": "连续放置"
     },
@@ -4631,5 +4632,19 @@
         "use": "使用我的位置"
       }
     }
+  },
+  "wall-arcify": {
+    "wheel-target": "滚轮调整",
+    "step": "步长",
+    "switch-target": "切换{{target}}",
+    "switch-step": "步长 {{step}} cm",
+    "cancel-hint": "取消",
+    "wheel-hint": "{{target}} {{value}} · 滚轮调整",
+    "sagitta-decrease": "减小弦高",
+    "sagitta-increase": "增大弦高",
+    "subdivision-decrease": "减少细分",
+    "subdivision-increase": "增加细分",
+    "confirm-hint": "确认",
+    "confirm-double-tap": "双击确认"
   }
 }
