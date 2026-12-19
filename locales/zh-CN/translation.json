@@ -136,7 +136,8 @@
     "unlock": "解锁",
     "hide": "隐藏",
     "show": "显示",
-    "arcify-wall": "弧线化"
+    "arcify-wall": "弧线化",
+    "split-wall": "墙体分割"
   },
   "unit": {
     "name": "单位"
@@ -190,6 +191,7 @@
     "opacity": "透明度",
     "sagitta": "弦高",
     "subdivision": "细分",
+    "split-cuts": "刀数",
     "horizontal": "水平",
     "vertical": "垂直",
     "radius": "半径",
@@ -340,7 +342,6 @@
     "host-update-unsupported": "当前宿主版本不支持更新模型，请升级宿主后重试。",
     "host-restore-failed": "无法读取宿主模型目录，请检查宿主连接后重试。",
     "import-name-conflict": "导入模型与目录中的同名模型内容不同。请先重命名或移除冲突模型后重试。",
-
     "add-model": "添加模型",
     "add-single": "单个添加",
     "add-batch": "批量添加",
@@ -3687,6 +3688,7 @@
     "mode-off": "关闭",
     "mode-label": "吸附：{{mode}}",
     "grid-step": "网格：{{length}}",
+    "tap": "轻点",
     "elevation-level": "楼层",
     "elevation-wall-base": "墙底",
     "elevation-wall-top": "墙顶",
@@ -3949,7 +3951,8 @@
       "elevation": "调整墙体离地高度",
       "side-a": "调整墙厚",
       "side-b": "调整墙厚",
-      "curve": "拖动弯曲墙体"
+      "curve": "拖动弯曲墙体",
+      "split": "点击分割墙体"
     }
   },
   "roof": {
@@ -4211,7 +4214,6 @@
     "recovery-description": "可以先导出当前数据，再尝试恢复页面。恢复文件包含当前编辑状态。",
     "export-recovery": "导出恢复数据",
     "retry-page": "重试页面",
-
     "name": "错误",
     "error-message": "错误消息",
     "name-required": "名称不能为空",
@@ -4274,6 +4276,15 @@
       "too-small": "露台面积太小",
       "occupied": "这里不能放置露台"
     }
+  },
+  "wall-split": {
+    "place-cut": "沿墙移动，点击落刀",
+    "cancel-hint": "取消分割",
+    "bypass-snap": "临时跳过吸附",
+    "wheel-hint": "{{count}} 段 · 滚轮调整",
+    "cut-count": "{{count}} 段",
+    "cut-decrease": "减少分段",
+    "cut-increase": "增加分段"
   },
   "feedback": {
     "issue-report": "问题反馈"
@@ -4396,7 +4407,9 @@
       "draw-hole": "在墙体上绘制",
       "cancel-adsorption": "取消吸附",
       "cancel-adsorption-verb": "按住",
-      "cancel-drawing": "取消绘制"
+      "cancel-drawing": "取消绘制",
+      "placement-single": "单次放置",
+      "placement-continuous": "连续放置"
     },
     "roam-operation": {
       "name": "漫游操作",
@@ -4425,8 +4438,8 @@
     "view-3d": {
       "name": "三维视图",
       "mouse-interaction": "鼠标交互",
-      "left-drag-right-rotate": "左键拖拽，右键旋转",
-      "left-rotate-right-drag": "左键旋转，右键拖拽",
+      "middle-drag-right-rotate": "中键拖拽，右键旋转",
+      "middle-rotate-right-drag": "中键旋转，右键拖拽",
       "scroll-speed": "滚轮缩放速度",
       "pan-speed": "平移速度",
       "rotate-speed": "旋转速度",
@@ -4581,7 +4594,6 @@
     "buildings-empty-fallback": "选区内未找到建筑数据，已使用占位建筑",
     "buildings-fetch-failed-fallback": "外景建筑数据获取失败，已使用占位建筑"
   },
-
   "viewer": {
     "daylight": {
       "sky": {

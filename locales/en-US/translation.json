@@ -136,7 +136,8 @@
     "unlock": "Unlock",
     "hide": "Hide",
     "show": "Show",
-    "arcify-wall": "Arcify"
+    "arcify-wall": "Arcify",
+    "split-wall": "Split Wall"
   },
   "unit": {
     "name": "Unit"
@@ -190,6 +191,7 @@
     "opacity": "Opacity",
     "sagitta": "Sagitta",
     "subdivision": "Subdivision",
+    "split-cuts": "Cuts",
     "horizontal": "Horizontal",
     "vertical": "Vertical",
     "radius": "Radius",
@@ -335,7 +337,6 @@
     "host-update-unsupported": "This host does not support model updates. Upgrade the host and try again.",
     "host-restore-failed": "Could not read the host model catalog. Check the host connection and try again.",
     "import-name-conflict": "An imported model conflicts with an existing model of the same name. Rename or remove the conflicting model and try again.",
-
     "add-model": "Add Model",
     "add-single": "Add Single",
     "add-batch": "Add Batch",
@@ -3682,6 +3683,7 @@
     "mode-off": "Off",
     "mode-label": "Snapping: {{mode}}",
     "grid-step": "Grid: {{length}}",
+    "tap": "Tap",
     "elevation-level": "Level",
     "elevation-wall-base": "Wall base",
     "elevation-wall-top": "Wall top",
@@ -3944,7 +3946,8 @@
       "elevation": "Adjust wall elevation",
       "side-a": "Adjust wall thickness",
       "side-b": "Adjust wall thickness",
-      "curve": "Drag to curve wall"
+      "curve": "Drag to curve wall",
+      "split": "Click to split the wall"
     }
   },
   "roof": {
@@ -4206,7 +4209,6 @@
     "recovery-description": "Export your current data before trying to restore the page. The recovery file contains the current editing state.",
     "export-recovery": "Export recovery data",
     "retry-page": "Retry page",
-
     "name": "Error",
     "error-message": "Error Message",
     "name-required": "Name cannot be empty",
@@ -4269,6 +4271,15 @@
       "too-small": "Too small for a terrace.",
       "occupied": "Can't place a terrace here."
     }
+  },
+  "wall-split": {
+    "place-cut": "Move along wall, click to cut",
+    "cancel-hint": "Cancel split",
+    "bypass-snap": "Bypass snapping",
+    "wheel-hint": "{{count}} cuts · scroll to change",
+    "cut-count": "{{count}} cut(s)",
+    "cut-decrease": "Fewer segments",
+    "cut-increase": "More segments"
   },
   "feedback": {
     "issue-report": "Issue Feedback"
@@ -4391,7 +4402,9 @@
       "draw-hole": "Draw on a wall",
       "cancel-adsorption": "Cancel Adsorption",
       "cancel-adsorption-verb": "Hold ",
-      "cancel-drawing": "Cancel Drawing"
+      "cancel-drawing": "Cancel Drawing",
+      "placement-single": "Place once",
+      "placement-continuous": "Place continuously"
     },
     "roam-operation": {
       "name": "Roam Operation",
@@ -4420,8 +4433,8 @@
     "view-3d": {
       "name": "3D View",
       "mouse-interaction": "Mouse Interaction",
-      "left-drag-right-rotate": "Left-click to Drag, Right-click to Rotate",
-      "left-rotate-right-drag": "Left-click to Rotate, Right-click to Drag",
+      "middle-drag-right-rotate": "Middle-click to Drag, Right-click to Rotate",
+      "middle-rotate-right-drag": "Middle-click to Rotate, Right-click to Drag",
       "scroll-speed": "Scroll Zoom Speed",
       "pan-speed": "Pan Speed",
       "rotate-speed": "Rotate Speed",
@@ -4576,7 +4589,6 @@
     "buildings-empty-fallback": "No buildings found in the selection; using placeholder buildings",
     "buildings-fetch-failed-fallback": "Failed to fetch exterior building data; using placeholder buildings"
   },
-
   "viewer": {
     "daylight": {
       "sky": {
