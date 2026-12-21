@@ -4226,7 +4226,8 @@
     "export-failed": "Export failed. Please try again later.",
     "import-failed": "Import failed. Please try again later.",
     "fullscreen-unsupported": "Full screen is not supported in this browser.",
-    "hole-on-virtual-wall": "Cannot place doors or windows on a virtual wall"
+    "hole-on-virtual-wall": "Cannot place doors or windows on a virtual wall",
+    "screenshot-failed": "Screenshot failed. Please try again later."
   },
   "file": {
     "export-success": "Exported {{fileName}}",

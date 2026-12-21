@@ -4231,7 +4231,8 @@
     "export-failed": "导出失败，请稍后重试",
     "import-failed": "导入失败，请稍后重试",
     "fullscreen-unsupported": "当前浏览器不支持全屏",
-    "hole-on-virtual-wall": "虚拟墙上不能开门窗"
+    "hole-on-virtual-wall": "虚拟墙上不能开门窗",
+    "screenshot-failed": "截图失败，请稍后重试"
   },
   "file": {
     "export-success": "已导出 {{fileName}}",
