@@ -4294,7 +4294,7 @@
   "theme": {
     "dark-theme": "深色主题",
     "light-theme": "浅色主题",
-    "system-theme": "系统主题"
+    "system-theme": "跟随系统"
   },
   "stylize": {
     "name": "风格渲染",

@@ -4289,7 +4289,7 @@
   "theme": {
     "dark-theme": "Dark Theme",
     "light-theme": "Light Theme",
-    "system-theme": "System Theme"
+    "system-theme": "Follow System"
   },
   "stylize": {
     "name": "Style Rendering",

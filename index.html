@@ -14,25 +14,180 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Nxtspace" />
     <title>Nxtspace</title>
-    <script type="module" crossorigin src="/static/js/index-B11adRKw.js"></script>
+    <script type="module" crossorigin src="/static/js/index-CmeOGeEX.js"></script>
     <link rel="modulepreload" crossorigin href="/static/js/rolldown-runtime-XKyaHtl9.js">
     <link rel="modulepreload" crossorigin href="/static/js/framework-BYrWUm3r.js">
-    <link rel="modulepreload" crossorigin href="/static/js/utils-BS73Sl5o.js">
+    <link rel="modulepreload" crossorigin href="/static/js/utils-DC8K_oj9.js">
     <link rel="modulepreload" crossorigin href="/static/js/state-vendor-Cn627fLf.js">
     <link rel="modulepreload" crossorigin href="/static/js/three-engine-t2UrszF-.js">
     <link rel="modulepreload" crossorigin href="/static/js/leafer-engine-8OT9rNbv.js">
     <link rel="modulepreload" crossorigin href="/static/js/rapier-CiZdlGOG.js">
-    <link rel="modulepreload" crossorigin href="/static/js/store-ComUydW0.js">
+    <link rel="modulepreload" crossorigin href="/static/js/store-wX4eCFEo.js">
     <link rel="modulepreload" crossorigin href="/static/js/post-message-constant-D9Dq0LHo.js">
     <link rel="modulepreload" crossorigin href="/static/js/dist-CL2kRJAZ.js">
-    <link rel="modulepreload" crossorigin href="/static/js/ui-vendor-m-1etnln.js">
-    <link rel="modulepreload" crossorigin href="/static/js/render-3d-DLig9iUQ.js">
-    <link rel="modulepreload" crossorigin href="/static/js/armchair-D-MOECY0.js">
+    <link rel="modulepreload" crossorigin href="/static/js/ui-vendor-BDdshbaP.js">
+    <link rel="modulepreload" crossorigin href="/static/js/render-3d-BHambU4f.js">
+    <link rel="modulepreload" crossorigin href="/static/js/armchair-BvIYOdT5.js">
     <link rel="modulepreload" crossorigin href="/static/js/keyboard-PuqsoxT-.js">
-    <link rel="modulepreload" crossorigin href="/static/js/collab-DfzcB8zC.js">
-    <link rel="stylesheet" crossorigin href="/static/css/index-D1CTH0oO.css">
+    <link rel="modulepreload" crossorigin href="/static/js/collab-CxHMT3CX.js">
+    <link rel="stylesheet" crossorigin href="/static/css/index-X5xPT5HQ.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
+    <script>
+      // 首屏加载页（Figma 风格）：纯 JS + CSS，不依赖 bundle，HTML 解析后即刻显示。
+      // Logo + 进度条，无文字。等页面画布就绪后收尾（无画布页面走观察窗口兜底），不写死具体路由或容器。
+      (function () {
+        var ID = "nxtspace-boot-loading";
+        if (document.getElementById(ID)) return;
+
+        var style = document.createElement("style");
+        style.textContent =
+          "#" +
+          ID +
+          "{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:#fff;transition:opacity .35s ease;}" +
+          "#" +
+          ID +
+          ".is-done{opacity:0;pointer-events:none;}" +
+          "#" +
+          ID +
+          " .boot-inner{display:flex;flex-direction:column;align-items:center;gap:20px;}" +
+          "#" +
+          ID +
+          " .boot-logo{width:64px;height:64px;user-select:none;-webkit-user-drag:none;pointer-events:none;}" +
+          "#" +
+          ID +
+          " .boot-track{display:block;width:180px;height:3px;border-radius:999px;background:rgba(0,0,0,.1);overflow:hidden;}" +
+          "#" +
+          ID +
+          " .boot-bar{display:block;height:100%;width:0;border-radius:999px;background:#1c1917;transition:width .2s ease;}" +
+          "#" +
+          ID +
+          ".dark{background:#262626;}" +
+          "#" +
+          ID +
+          ".dark .boot-track{background:rgba(255,255,255,.16);}" +
+          "#" +
+          ID +
+          ".dark .boot-bar{background:#fafafa;}";
+        document.head.appendChild(style);
+
+        // 读取应用当前主题，让加载页与后续界面保持一致（避免深浅色闪一下）。
+        // 与 ThemeProvider 对齐：localStorage[Nxtspace-theme] = dark/light/system，
+        // system 时按系统偏好解析；localStorage 不可用时回落到系统偏好。
+        var themeKey = "Nxtspace-theme";
+        var theme = "system";
+        try {
+          theme = localStorage.getItem(themeKey) || "system";
+        } catch (e) {}
+        if (theme !== "dark" && theme !== "light") {
+          var prefersDark = false;
+          try {
+            prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          } catch (e) {}
+          theme = prefersDark ? "dark" : "light";
+        }
+
+        var layer = document.createElement("div");
+        layer.id = ID;
+        if (theme === "dark") layer.classList.add("dark");
+        layer.innerHTML =
+          '<div class="boot-inner">' +
+          '<img class="boot-logo" src="/pwa/icon-192x192.png" alt="" />' +
+          '<span class="boot-track"><span class="boot-bar"></span></span>' +
+          "</div>";
+        document.body.appendChild(layer);
+
+        var bar = layer.querySelector(".boot-bar");
+        var rootEl = document.getElementById("root");
+        var value = 0;
+        var growTimer = null;
+        var fallbackTimer = null;
+        var observer = null;
+        var settleTimer = null;
+        var raf1 = null;
+        var raf2 = null;
+        var done = false;
+
+        // 缓慢逼近 90%，页面就绪后再补到 100%
+        function grow() {
+          var left = 90 - value;
+          if (left > 0.5) {
+            value += left * 0.15;
+            bar.style.width = value + "%";
+            growTimer = setTimeout(grow, 100);
+          }
+        }
+        growTimer = setTimeout(grow, 80);
+
+        function finish() {
+          if (done) return;
+          done = true;
+          if (growTimer) clearTimeout(growTimer);
+          if (fallbackTimer) clearTimeout(fallbackTimer);
+          if (settleTimer) clearTimeout(settleTimer);
+          if (observer) observer.disconnect();
+          if (raf1) cancelAnimationFrame(raf1);
+          if (raf2) cancelAnimationFrame(raf2);
+          bar.style.width = "100%";
+          setTimeout(function () {
+            layer.classList.add("is-done");
+            setTimeout(function () {
+              layer.remove();
+              style.remove();
+            }, 360);
+          }, 160);
+        }
+
+        // 通用就绪判断：不认具体容器 id、不认路由，唯一信号是页面里是否出现 canvas。
+        //  - 出现 canvas → 画布已挂载，等它绘制首帧（两帧）后再淡出，避免露出空白画布区；
+        //  - 始终没有 canvas（如 viewer / 404 等无画布页面）→ 骨架出现后留一个观察窗口即收尾。
+        function anyCanvas() {
+          return document.querySelector("canvas");
+        }
+        function hasContent() {
+          return rootEl && rootEl.children.length > 0;
+        }
+        function afterTwoFrames() {
+          raf1 = requestAnimationFrame(function () {
+            raf2 = requestAnimationFrame(finish);
+          });
+        }
+        // 画布就绪则断开观察、取消无画布兜底，等两帧收尾；返回是否就绪。
+        function canvasReady() {
+          if (done || !anyCanvas()) return false;
+          if (observer) {
+            observer.disconnect();
+            observer = null;
+          }
+          if (settleTimer) {
+            clearTimeout(settleTimer);
+            settleTimer = null;
+          }
+          afterTwoFrames();
+          return true;
+        }
+        observer = new MutationObserver(function () {
+          if (canvasReady()) return;
+          // 骨架出现但暂无 canvas：画布在 useEffect 里异步挂载，给一个观察窗口
+          if (hasContent() && !settleTimer) {
+            settleTimer = setTimeout(function () {
+              settleTimer = null;
+              // 窗口内始终无 canvas → 判定为无画布页面，直接收尾
+              if (!canvasReady()) finish();
+            }, 1200);
+          }
+        });
+        observer.observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+        // canvas 可能已先于监听挂载（极端情况），主动检查一次
+        canvasReady();
+
+        // 兜底：极端情况下 React 未挂载成功（如异常），也要关闭加载页，避免遮挡错误页
+        fallbackTimer = setTimeout(finish, 15000);
+      })();
+    </script>
   </body>
 </html>
