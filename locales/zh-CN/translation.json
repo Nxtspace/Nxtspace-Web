@@ -92,6 +92,13 @@
     "title": "Nxtspace",
     "version": "版本"
   },
+  "seo": {
+    "title": "Nxtspace",
+    "description": "Nxtspace 让建筑与室内设计从户型图到三维实景一气呵成：在浏览器里绘制二维平面，实时生成可交互的 3D 场景，拖拽材质与家具模型即刻出效果图，支持多人实时协同、一键生成真实外景及 GLB/OBJ/SVG 导出。免安装，打开即用。",
+    "keywords": "在线3D设计,户型图绘制,室内设计软件,装修效果图,建筑可视化,三维建模,多人协同设计,GLB导出,在线设计工具",
+    "image-alt": "Nxtspace 应用图标",
+    "locale": "zh_CN"
+  },
   "operation": {
     "minimize": "最小化",
     "maximize": "最大化",

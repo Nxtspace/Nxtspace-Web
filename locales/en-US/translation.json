@@ -92,6 +92,13 @@
     "title": "Nxtspace",
     "version": "Version"
   },
+  "seo": {
+    "title": "Nxtspace",
+    "description": "Nxtspace takes architecture and interior design from floor plan to 3D reality in one flow. Sketch a 2D plan in your browser and watch an interactive 3D scene appear instantly. Drag materials and furniture to render on the spot, collaborate live, generate real-world surroundings in a click, and export to GLB, OBJ or SVG. No install, just open and create.",
+    "keywords": "online 3D design,floor plan software,interior design tool,3D architecture,home decoration,real-time 3D visualization,multi-user collaboration,GLB export",
+    "image-alt": "Nxtspace app icon",
+    "locale": "en_US"
+  },
   "operation": {
     "minimize": "Minimize",
     "maximize": "Maximize",

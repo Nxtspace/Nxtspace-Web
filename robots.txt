@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 404 页面无需索引
+Disallow: /not-found
+
+Sitemap: https://nxtspace.github.io/Nxtspace-Web/sitemap.xml
