@@ -67,7 +67,7 @@
     </script>
 
     <title>Nxtspace</title>
-    <script type="module" crossorigin src="/static/js/index-BQDapfpk.js"></script>
+    <script type="module" crossorigin src="/static/js/index-Dcae_RJp.js"></script>
     <link rel="modulepreload" crossorigin href="/static/js/rolldown-runtime-XKyaHtl9.js">
     <link rel="modulepreload" crossorigin href="/static/js/framework-BYrWUm3r.js">
     <link rel="modulepreload" crossorigin href="/static/js/utils-DC8K_oj9.js">
@@ -75,21 +75,21 @@
     <link rel="modulepreload" crossorigin href="/static/js/three-engine-t2UrszF-.js">
     <link rel="modulepreload" crossorigin href="/static/js/leafer-engine-8OT9rNbv.js">
     <link rel="modulepreload" crossorigin href="/static/js/rapier-CiZdlGOG.js">
-    <link rel="modulepreload" crossorigin href="/static/js/store-DghUdQAp.js">
+    <link rel="modulepreload" crossorigin href="/static/js/store-D4P7xRl6.js">
     <link rel="modulepreload" crossorigin href="/static/js/post-message-constant-D9Dq0LHo.js">
     <link rel="modulepreload" crossorigin href="/static/js/dist-CL2kRJAZ.js">
     <link rel="modulepreload" crossorigin href="/static/js/ui-vendor-BDdshbaP.js">
-    <link rel="modulepreload" crossorigin href="/static/js/render-3d-LlbKwI80.js">
-    <link rel="modulepreload" crossorigin href="/static/js/armchair-D64SY3a7.js">
+    <link rel="modulepreload" crossorigin href="/static/js/render-3d-DvUkY52T.js">
+    <link rel="modulepreload" crossorigin href="/static/js/armchair-CK50fI7b.js">
     <link rel="modulepreload" crossorigin href="/static/js/keyboard-PuqsoxT-.js">
-    <link rel="modulepreload" crossorigin href="/static/js/collab-UmCN7bjo.js">
+    <link rel="modulepreload" crossorigin href="/static/js/collab-CbaaWTaD.js">
     <link rel="stylesheet" crossorigin href="/static/css/index-X5xPT5HQ.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
     <script>
       // 首屏加载页，纯 JS + CSS，不依赖 bundle，HTML 解析后即刻显示。
-      // Logo + 进度条，无文字。等页面画布就绪后收尾（无画布页面走观察窗口兜底），不写死具体路由或容器。
+      // Logo + 进度条，无文字。只在页面画布出现并绘制首帧后收尾；超时不强制关闭，进度条停在 90% 等待用户刷新。不写死具体路由或容器。
       (function () {
         var ID = "nxtspace-boot-loading";
         if (document.getElementById(ID)) return;
@@ -154,12 +154,9 @@
         document.body.appendChild(layer);
 
         var bar = layer.querySelector(".boot-bar");
-        var rootEl = document.getElementById("root");
         var value = 0;
         var growTimer = null;
-        var fallbackTimer = null;
         var observer = null;
-        var settleTimer = null;
         var raf1 = null;
         var raf2 = null;
         var done = false;
@@ -179,8 +176,6 @@
           if (done) return;
           done = true;
           if (growTimer) clearTimeout(growTimer);
-          if (fallbackTimer) clearTimeout(fallbackTimer);
-          if (settleTimer) clearTimeout(settleTimer);
           if (observer) observer.disconnect();
           if (raf1) cancelAnimationFrame(raf1);
           if (raf2) cancelAnimationFrame(raf2);
@@ -195,43 +190,28 @@
         }
 
         // 通用就绪判断：不认具体容器 id、不认路由，唯一信号是页面里是否出现 canvas。
-        //  - 出现 canvas → 画布已挂载，等它绘制首帧（两帧）后再淡出，避免露出空白画布区；
-        //  - 始终没有 canvas（如 viewer / 404 等无画布页面）→ 骨架出现后留一个观察窗口即收尾。
+        // 出现 canvas 后等它绘制首帧（两帧）再淡出，避免露出空白画布区；
+        // 在此之前（包括加载超时、无画布页面）一律不关闭，进度条停在 90% 等待用户刷新。
         function anyCanvas() {
           return document.querySelector("canvas");
-        }
-        function hasContent() {
-          return rootEl && rootEl.children.length > 0;
         }
         function afterTwoFrames() {
           raf1 = requestAnimationFrame(function () {
             raf2 = requestAnimationFrame(finish);
           });
         }
-        // 画布就绪则断开观察、取消无画布兜底，等两帧收尾；返回是否就绪。
+        // 画布就绪则断开观察、等两帧收尾；返回是否就绪。
         function canvasReady() {
           if (done || !anyCanvas()) return false;
           if (observer) {
             observer.disconnect();
             observer = null;
           }
-          if (settleTimer) {
-            clearTimeout(settleTimer);
-            settleTimer = null;
-          }
           afterTwoFrames();
           return true;
         }
         observer = new MutationObserver(function () {
-          if (canvasReady()) return;
-          // 骨架出现但暂无 canvas：画布在 useEffect 里异步挂载，给一个观察窗口
-          if (hasContent() && !settleTimer) {
-            settleTimer = setTimeout(function () {
-              settleTimer = null;
-              // 窗口内始终无 canvas → 判定为无画布页面，直接收尾
-              if (!canvasReady()) finish();
-            }, 1200);
-          }
+          canvasReady();
         });
         observer.observe(document.documentElement, {
           childList: true,
@@ -239,9 +219,6 @@
         });
         // canvas 可能已先于监听挂载（极端情况），主动检查一次
         canvasReady();
-
-        // 兜底：极端情况下 React 未挂载成功（如异常），也要关闭加载页，避免遮挡错误页
-        fallbackTimer = setTimeout(finish, 15000);
       })();
     </script>
   </body>

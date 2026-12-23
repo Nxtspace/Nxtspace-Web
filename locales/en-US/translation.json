@@ -3956,6 +3956,18 @@
       "curve": "Drag to curve wall",
       "arcify": "Click to arcify the wall",
       "split": "Click to split the wall"
+    },
+    "planting-bed": {
+      "vertex": "Drag planting bed outline vertex",
+      "midpoint": "Click to add outline vertex",
+      "height": "Adjust planting bed height",
+      "elevation": "Adjust planting bed elevation"
+    },
+    "terrace": {
+      "vertex": "Drag terrace outline vertex",
+      "midpoint": "Click to add outline vertex",
+      "height": "Adjust terrace slab thickness",
+      "elevation": "Adjust terrace elevation"
     }
   },
   "roof": {

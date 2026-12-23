@@ -3961,6 +3961,18 @@
       "curve": "拖动弯曲墙体",
       "arcify": "点击弧线化墙体",
       "split": "点击分割墙体"
+    },
+    "planting-bed": {
+      "vertex": "拖动植被床轮廓顶点",
+      "midpoint": "点击添加轮廓顶点",
+      "height": "调整植被床高度",
+      "elevation": "调整植被床离地高度"
+    },
+    "terrace": {
+      "vertex": "拖动露台轮廓顶点",
+      "midpoint": "点击添加轮廓顶点",
+      "height": "调整露台楼板厚度",
+      "elevation": "调整露台离地高度"
     }
   },
   "roof": {
