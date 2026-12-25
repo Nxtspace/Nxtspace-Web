@@ -100,6 +100,7 @@
     "locale": "en_US"
   },
   "operation": {
+    "camera-gizmo": "Eye-level View",
     "minimize": "Minimize",
     "maximize": "Maximize",
     "close": "Close",
@@ -123,7 +124,10 @@
     "switch-3d-view": "Switch 3D View",
     "switch-2d-view": "Switch 2D View",
     "scene-split": "Split View",
-    "scene-split-swap": "Swap sides",
+    "scene-split-swap-horizontal": "Swap left and right",
+    "scene-split-swap-vertical": "Swap top and bottom",
+    "scene-split-horizontal": "Left / Right layout",
+    "scene-split-vertical": "Top / Bottom layout",
     "copy": "Copy",
     "paste": "Paste",
     "cut": "Cut",

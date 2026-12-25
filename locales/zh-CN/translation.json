@@ -100,6 +100,7 @@
     "locale": "zh_CN"
   },
   "operation": {
+    "camera-gizmo": "人眼观察",
     "minimize": "最小化",
     "maximize": "最大化",
     "close": "关闭",
@@ -123,7 +124,10 @@
     "switch-3d-view": "切换3D视图",
     "switch-2d-view": "切换2D视图",
     "scene-split": "场景分割",
-    "scene-split-swap": "左右互换",
+    "scene-split-swap-horizontal": "左右互换",
+    "scene-split-swap-vertical": "上下互换",
+    "scene-split-horizontal": "左右布局",
+    "scene-split-vertical": "上下布局",
     "copy": "复制",
     "paste": "粘贴",
     "cut": "剪切",
