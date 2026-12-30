@@ -1,7 +1,7 @@
 {
   "flight": {
     "mode": "Flight mode",
-    "start": "Click to fly",
+    "start": "Start flight",
     "ascend": "Ascend",
     "descend": "Descend",
     "boost": "Boost",
@@ -241,7 +241,23 @@
     "planting-edging-none": "None",
     "planting-edging-steel": "Steel",
     "planting-edging-stone": "Stone",
-    "planting-seed": "Seed"
+    "planting-seed": "Seed",
+    "rock-type": "Rock Type",
+    "rock-type-boulder": "Boulder",
+    "rock-type-fjord": "Fjord",
+    "rock-type-granite": "Granite",
+    "rock-type-volcanic": "Volcanic",
+    "rock-type-river": "River",
+    "rock-type-stacked": "Stacked",
+    "rock-type-stepping": "Stepping",
+    "rock-seed": "Shape Seed",
+    "rock-form": "Form",
+    "rock-form-faceted": "Faceted",
+    "rock-form-weathered": "Weathered",
+    "rock-weathering": "Weathering",
+    "rock-moss": "Moss",
+    "rock-strata": "Strata",
+    "rock-lichen": "Lichen"
   },
   "view-helper": {
     "right": "Right",
@@ -447,7 +463,8 @@
       "door": "Door",
       "window": "Window",
       "planting-bed": "Planting Bed",
-      "terrace": "Terrace"
+      "terrace": "Terrace",
+      "rock": "Rock"
     },
     "element": {
       "measurement": "Measurement",
@@ -2403,6 +2420,14 @@
       "Gable": "Gable",
       "Planting Bed": "Planting Bed",
       "Terrace": "Terrace",
+      "Rock": "Rock",
+      "Boulder": "Boulder",
+      "Fjord": "Fjord",
+      "Granite": "Granite",
+      "Volcanic": "Volcanic",
+      "River": "River",
+      "Stacked": "Stacked",
+      "Stepping": "Stepping",
       "Hip": "Hip",
       "Conical": "Conical",
       "Curved Stairs": "Curved Stairs",
@@ -3889,7 +3914,8 @@
       "roam-collision-roofs": "Roofs",
       "roam-collision-stairs": "Stairs",
       "color": "Color",
-      "texture": "Texture"
+      "texture": "Texture",
+      "roam-collision-rocks": "Rocks"
     }
   },
   "focus": {
@@ -3972,6 +3998,12 @@
       "midpoint": "Click to add outline vertex",
       "height": "Adjust terrace slab thickness",
       "elevation": "Adjust terrace elevation"
+    },
+    "rock": {
+      "vertex": "Drag rock outline vertex",
+      "midpoint": "Click to add outline vertex",
+      "height": "Adjust rock height",
+      "elevation": "Adjust rock elevation"
     }
   },
   "roof": {
@@ -4087,7 +4119,7 @@
       "landing": "Landing",
       "winder": "Winder"
     },
-    "place": "Click to place",
+    "place": "Place",
     "rotate": "Rotate",
     "sections": {
       "shape": "Shape",
@@ -4301,7 +4333,7 @@
     "place-cut": "Move along wall, click to cut",
     "cancel-hint": "Cancel",
     "bypass-snap": "Bypass snapping",
-    "wheel-hint": "{{count}} cuts · scroll to change",
+    "wheel-hint": "{{count}} segments · Adjust",
     "cut-count": "{{count}} cut(s)",
     "cut-decrease": "Fewer segments",
     "cut-increase": "More segments"
@@ -4385,18 +4417,18 @@
     },
     "select-operation": {
       "name": "Select Operation",
-      "select-element": "Select Element",
+      "select-element": "Select",
       "select-element-verb": "Click ",
       "box-select": "Box Select",
       "box-select-verb": "Hold ",
-      "multiple-select": "Multiple Select",
+      "multiple-select": "Multi-select",
       "toggle-select": "Add / Remove Selection",
-      "same-select": "Select Same Type",
+      "same-select": "Select same type",
       "same-select-verb": "Press "
     },
     "material-operation": {
       "name": "Material",
-      "tile-adjacent": "tile to all adjacent faces",
+      "tile-adjacent": "Tile all adjacent faces",
       "tile-adjacent-verb": "Hold "
     },
     "edit-operation": {
@@ -4425,7 +4457,7 @@
       "name": "Draw Operation",
       "draw": "Click to draw",
       "draw-hole": "Draw on a wall",
-      "cancel-adsorption": "Cancel Adsorption",
+      "cancel-adsorption": "Disable snap",
       "cancel-adsorption-verb": "Hold ",
       "cancel-drawing": "Cancel",
       "placement-single": "Place once",
@@ -4532,7 +4564,8 @@
     "vertex": "Vertex",
     "group": "Group",
     "layer": "level",
-    "locked-tip": "This {{name}} is locked, please unlock it first."
+    "locked-tip": "This {{name}} is locked, please unlock it first.",
+    "rock": "Rock"
   },
   "router": {
     "editor": "Editor",
@@ -4658,12 +4691,42 @@
     "switch-target": "Switch to {{target}}",
     "switch-step": "Step {{step}} cm",
     "cancel-hint": "Cancel",
-    "wheel-hint": "{{target}} {{value}} · Scroll",
+    "wheel-hint": "{{target}} {{value}} · Adjust",
     "sagitta-decrease": "Decrease sagitta",
     "sagitta-increase": "Increase sagitta",
     "subdivision-decrease": "Fewer subdivisions",
     "subdivision-increase": "More subdivisions",
     "confirm-hint": "Confirm",
     "confirm-double-tap": "Double-tap to confirm"
+  },
+  "rock": {
+    "place": "Place",
+    "pick-point": "Pick Point",
+    "finish": "Finish",
+    "back": "Undo Point",
+    "cancel": "Cancel",
+    "edit-drag": "Drag or edit vertices",
+    "error": {
+      "min-points": "Add at least three outline points.",
+      "no-area": "The rock outline is too small (at least 0.25 square metres).",
+      "crossing": "The outline must be a simple polygon with no crossings or repeated points.",
+      "max-points": "The outline has 64 points. Press Enter to finish, or Backspace to revise it."
+    }
+  },
+  "edit-hint": {
+    "group": "Drag or use handles",
+    "wall": "Drag or use handles",
+    "door": "Drag or use handles",
+    "window": "Drag or use handles",
+    "thing": "Drag or use handles",
+    "roof": "Drag or use handles",
+    "stair": "Drag or use handles",
+    "terrace": "Drag or edit vertices",
+    "planting-bed": "Drag or edit vertices",
+    "reference-picture": "Drag or resize corners",
+    "locked": "Locked",
+    "unlock": "Unlock",
+    "layer-locked": "Layer locked",
+    "zone": "Move walls to resize"
   }
 }

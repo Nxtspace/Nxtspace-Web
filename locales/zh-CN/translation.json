@@ -1,7 +1,7 @@
 {
   "flight": {
     "mode": "飞行模式",
-    "start": "点击开始飞行",
+    "start": "开始飞行",
     "ascend": "上升",
     "descend": "下降",
     "boost": "加速",
@@ -58,7 +58,7 @@
     "unit": "测量单位",
     "height": "垂直高度",
     "edit-height": "设置体积高度",
-    "back": "撤回上一点",
+    "back": "回退一点",
     "cancel": "取消",
     "save": "保存测量",
     "finish": "完成测量",
@@ -247,7 +247,23 @@
     "terrace-railing-glass": "玻璃",
     "terrace-railing-metal": "金属",
     "terrace-railing-wood": "木栏",
-    "terrace-railing-height": "围栏高度"
+    "terrace-railing-height": "围栏高度",
+    "rock-type": "石头类型",
+    "rock-type-boulder": "巨砾",
+    "rock-type-fjord": "峡湾岩",
+    "rock-type-granite": "花岗岩",
+    "rock-type-volcanic": "火山岩",
+    "rock-type-river": "河卵石",
+    "rock-type-stacked": "叠石",
+    "rock-type-stepping": "汀步石",
+    "rock-seed": "形体种子",
+    "rock-form": "造型",
+    "rock-form-faceted": "棱面",
+    "rock-form-weathered": "风化",
+    "rock-weathering": "风化程度",
+    "rock-moss": "苔藓",
+    "rock-strata": "层理",
+    "rock-lichen": "地衣"
   },
   "view-helper": {
     "right": "右",
@@ -452,7 +468,8 @@
       "door": "门",
       "window": "窗户",
       "planting-bed": "植被床",
-      "terrace": "露台"
+      "terrace": "露台",
+      "rock": "石头"
     },
     "element": {
       "measurement": "测量",
@@ -2408,6 +2425,14 @@
       "Gable": "双坡屋顶",
       "Planting Bed": "植被床",
       "Terrace": "露台",
+      "Rock": "石头",
+      "Boulder": "巨砾",
+      "Fjord": "峡湾岩",
+      "Granite": "花岗岩",
+      "Volcanic": "火山岩",
+      "River": "河卵石",
+      "Stacked": "叠石",
+      "Stepping": "汀步石",
       "Hip": "四坡屋顶",
       "Conical": "圆锥屋顶",
       "Curved Stairs": "弧形楼梯",
@@ -3894,7 +3919,8 @@
       "roam-collision-roofs": "屋顶",
       "roam-collision-stairs": "楼梯",
       "color": "颜色",
-      "texture": "纹理"
+      "texture": "纹理",
+      "roam-collision-rocks": "石头"
     }
   },
   "focus": {
@@ -3977,6 +4003,12 @@
       "midpoint": "点击添加轮廓顶点",
       "height": "调整露台楼板厚度",
       "elevation": "调整露台离地高度"
+    },
+    "rock": {
+      "vertex": "拖动石头轮廓顶点",
+      "midpoint": "点击添加轮廓顶点",
+      "height": "调整石头高度",
+      "elevation": "调整石头离地高度"
     }
   },
   "roof": {
@@ -4092,7 +4124,7 @@
       "landing": "平台",
       "winder": "扇形踏步"
     },
-    "place": "点击放置",
+    "place": "放置",
     "rotate": "旋转",
     "sections": {
       "shape": "形状",
@@ -4306,7 +4338,7 @@
     "place-cut": "沿墙移动，点击落刀",
     "cancel-hint": "取消",
     "bypass-snap": "临时跳过吸附",
-    "wheel-hint": "{{count}} 段 · 滚轮调整",
+    "wheel-hint": "{{count}} 段 · 调整",
     "cut-count": "{{count}} 段",
     "cut-decrease": "减少分段",
     "cut-increase": "增加分段"
@@ -4401,7 +4433,7 @@
     },
     "material-operation": {
       "name": "材质操作",
-      "tile-adjacent": "同时铺贴到全部相邻的面",
+      "tile-adjacent": "铺贴全部相邻面",
       "tile-adjacent-verb": "按住"
     },
     "edit-operation": {
@@ -4537,7 +4569,8 @@
     "vertex": "顶点",
     "group": "分组",
     "layer": "楼层",
-    "locked-tip": "该{{name}}已锁定，请先解除锁定。"
+    "locked-tip": "该{{name}}已锁定，请先解除锁定。",
+    "rock": "石头"
   },
   "router": {
     "editor": "编辑",
@@ -4663,12 +4696,42 @@
     "switch-target": "切换{{target}}",
     "switch-step": "步长 {{step}} cm",
     "cancel-hint": "取消",
-    "wheel-hint": "{{target}} {{value}} · 滚轮调整",
+    "wheel-hint": "{{target}} {{value}} · 调整",
     "sagitta-decrease": "减小弦高",
     "sagitta-increase": "增大弦高",
     "subdivision-decrease": "减少细分",
     "subdivision-increase": "增加细分",
     "confirm-hint": "确认",
     "confirm-double-tap": "双击确认"
+  },
+  "rock": {
+    "place": "放置",
+    "pick-point": "取点",
+    "finish": "完成",
+    "back": "回退一点",
+    "cancel": "取消",
+    "edit-drag": "拖动或编辑顶点",
+    "error": {
+      "min-points": "至少需要 3 个轮廓点",
+      "no-area": "石头轮廓面积太小（至少 0.25 平方米）",
+      "crossing": "轮廓不能自交，也不能重复落点",
+      "max-points": "已达 64 个点上限，按回车完成，或按退格键回退修改"
+    }
+  },
+  "edit-hint": {
+    "group": "拖动或手柄调整",
+    "wall": "拖动或手柄调整",
+    "door": "拖动或手柄调整",
+    "window": "拖动或手柄调整",
+    "thing": "拖动或手柄调整",
+    "roof": "拖动或手柄调整",
+    "stair": "拖动或手柄调整",
+    "terrace": "拖动或编辑顶点",
+    "planting-bed": "拖动或编辑顶点",
+    "reference-picture": "拖动或角点缩放旋转",
+    "locked": "已锁定",
+    "unlock": "解锁",
+    "layer-locked": "图层已锁定",
+    "zone": "移动墙体改范围"
   }
 }
